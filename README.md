@@ -56,5 +56,7 @@ X5X1X2X4XWY0X616	 fastboot                 # <--- entered fastboot via vol- + pw
 $
 ```
 
+## License
+fastbootunlocker-LI6 is released into the public domain under the [Unlicense](LICENSE).
 
 inspired by https://git.zx2c4.com/kernel-assisted-superuser/about/
