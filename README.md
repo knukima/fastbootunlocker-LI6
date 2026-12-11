@@ -59,4 +59,4 @@ $
 ## License
 fastbootunlocker-LI6 is released into the public domain under the [Unlicense](LICENSE).
 
-inspired by https://git.zx2c4.com/kernel-assisted-superuser/about/
+<!-- This document is inspired by https://git.zx2c4.com/kernel-assisted-superuser/about/ -->
